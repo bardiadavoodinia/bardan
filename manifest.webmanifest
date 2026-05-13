@@ -1,0 +1,18 @@
+{
+  "name": "Bardia Tech Support",
+  "short_name": "Bardia Tech",
+  "description": "Local tech support service website for Brossard and Montr\u00e9al.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
