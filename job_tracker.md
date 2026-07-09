@@ -21,6 +21,9 @@ Computer / electronics repair technician job search — Montréal / Rive-Sud (So
 | Top Tech Solutions | Cable Technician (Junior OK) | Montréal | https://to.indeed.com/aap66rxh2t6x | — | To apply | Yes | Verify still open. Junior-friendly — low-voltage, no CCQ needed. |
 | Motiontek Industrial | Field Service Technician | Montréal | https://to.indeed.com/aagwn8z9vqlw | — | To apply | Yes | Verify still open. **Check if driving/permit required — may exclude.** |
 | Rodeo FX | Service Desk Technician | Montréal | https://to.indeed.com/aaddbt4jtwwd | — | To apply | Yes | Verify still open. |
+| Octasic | Electronic Technician | Montréal | https://to.indeed.com/aa8tl8g7dxzg | — | To apply | Yes | **Strong bench match.** Posted 2026-07-08, full-time. Board-level electronics — soldering likely. Transit-friendly. |
+| Mecademic | Robotics Electronics Technician | Montréal | https://to.indeed.com/aadwxtgdzcch | — | To apply | Yes | **Strong bench match.** Posted 2026-07-06, permanent. Electronics assembly/test. Transit-friendly. |
+| Top Tech Solutions | Junior/Senior Cable Technicians | Montréal | https://to.indeed.com/aa2dkjrpwqr9 | — | To apply | Yes | Fresh posting (2026-06-14). Junior OK, low-voltage, no CCQ. |
 
 ---
 
