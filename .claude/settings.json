@@ -1,0 +1,18 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": { "source": "github", "repo": "anthropics/claude-plugins-official" }
+    },
+    "unslop-ai": {
+      "source": { "source": "github", "repo": "jlwin/unslop_ai" }
+    },
+    "egm": {
+      "source": { "source": "directory", "path": "./.claude/plugins/egm" }
+    }
+  },
+  "enabledPlugins": {
+    "claude-code-setup@claude-plugins-official": true,
+    "unslop@unslop-ai": true,
+    "egm@egm": true
+  }
+}
