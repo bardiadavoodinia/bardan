@@ -1,0 +1,14 @@
+[
+  {"clip": "clips/wheel_closeup.mp4", "start": 1.0, "beats": 2, "ramp": true},
+  {"clip": "clips/car_rolling_by.mp4", "start": 0.5, "beats": 1, "transition": "whip"},
+  {"clip": "clips/headlights.mp4",    "start": 2.0, "beats": 1, "transition": "zoom"},
+  {"clip": "clips/badge.mp4",         "start": 0.0, "beats": 2, "ramp": false, "speed": 0.6, "transition": "glitch"},
+  {"clip": "clips/exhaust_rear.mp4",  "start": 3.0, "beats": 2, "transition": "flash"},
+  {"clip": "clips/front_3_4.mp4",     "start": 1.5, "beats": 1, "transition": "whip"},
+  {"clip": "clips/second_car.mp4",    "start": 0.0, "beats": 1, "transition": "whip_v"},
+  {"clip": "clips/orbit_shot.mp4",    "start": 4.0, "beats": 2, "hud": true, "transition": "zoom"},
+  {"clip": "clips/big_wheel.mp4",     "start": 0.5, "beats": 2, "callout": [0.48, 0.6],
+   "labels": ["FORGED", "24\"", "GOLD", "CONCAVE", "5x120", "ET35"], "transition": "glitch"},
+  {"clip": "clips/drive_past.mp4",    "start": 0.0, "beats": 2, "transition": "wipe"},
+  {"clip": "clips/hero_shot.mp4",     "start": 2.0, "beats": 2, "transition": "leak"}
+]
